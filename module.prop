@@ -1,6 +1,6 @@
-id=x00td_default_bootanimation
-name=X00TD Default Bootanimation (A17)
+id=stock_asus_bootanimation_x00td
+name=Stock ASUS Bootanimation (X00TD - A17)
 version=v1.0
 versionCode=1
-author=Custom
-description=Restores default bootanimation to /system/product/media/bootanimation.zip
+author=ASUS-X00TD
+description=Возвращает оригинальную (стоковую) анимацию загрузки ASUS на прошивках Android 17 для ASUS ZenFone Max Pro M1 (X00TD).
