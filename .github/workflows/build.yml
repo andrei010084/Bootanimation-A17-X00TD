@@ -26,11 +26,11 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: Bootanimation-A17-X00TD
-          path: ../Bootanimation-A17-X00TD.zip
+          path: Bootanimation-A17-X00TD.zip
 
       - name: Create Release on tag
         if: startsWith(github.ref, 'refs/tags/')
         uses: softprops/action-gh-release@v2
         with:
-          files: ../Bootanimation-A17-X00TD.zip
+          files: Bootanimation-A17-X00TD.zip
           generate_release_notes: true
