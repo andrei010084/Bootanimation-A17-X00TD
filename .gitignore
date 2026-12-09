@@ -1,0 +1,4 @@
+*.zip
+!system/product/media/bootanimation.zip
+*.bak
+.DS_Store

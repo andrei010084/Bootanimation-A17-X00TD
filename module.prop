@@ -1,0 +1,6 @@
+id=x00td_default_bootanimation
+name=X00TD Default Bootanimation (A17)
+version=v1.0
+versionCode=1
+author=Custom
+description=Restores default bootanimation to /system/product/media/bootanimation.zip
